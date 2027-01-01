@@ -93,3 +93,29 @@ The repositories below are open, runnable reference implementations of the patte
 ---
 
 <sub>The animations on this page were modelled and rendered in Blender. The systems shown here are personal reference builds that use fictional data.</sub>
+
+<!-- OSS-UPSTREAM:START -->
+## Upstream Open-Source Contributions
+
+1 pull request merged, 2 in review, 4 code reviews given, across 3 upstream repositories.
+
+### Merged
+
+| Merged | Repository | Pull Request |
+| :--- | :--- | :--- |
+| 2026-12-28 | `Arize-ai/phoenix` | [fix(otel): emit file-endpoint credential warning in register and span processors (#19144)](https://github.com/Arize-ai/phoenix/pull/19144) |
+
+### In review
+
+| Opened | Repository | Pull Request |
+| :--- | :--- | :--- |
+| 2026-12-29 | `Arize-ai/phoenix` | [fix(otel): preserve OTLP env headers on gRPC when auth or client headers are set (#19261)](https://github.com/Arize-ai/phoenix/pull/19261) |
+| 2026-12-28 | `Arize-ai/phoenix` | [fix(evals): avoid forced tool_choice for Anthropic targets via litellm provider (#19234)](https://github.com/Arize-ai/phoenix/pull/19234) |
+
+### Code reviews given
+
+- 2027-01-01: [docling-project/docling#6494](https://github.com/docling-project/docling/pull/6494#pullrequestreview-6581730618) COMMENT review on docling #6494 (cp1252 mojibake guard): rejects valid Icelandic and single-token Western cp1252 files; misses exception chaining
+- 2026-12-30: [PrefectHQ/prefect#24747](https://github.com/PrefectHQ/prefect/pull/24747#pullrequestreview-6563553614) COMMENT review on Prefect #24747 (--start-at timezone probe): misses braced or space-padded numeric offsets; fixture calls Unix-only time.tzset()
+- 2026-12-28: [Arize-ai/phoenix#19230](https://github.com/Arize-ai/phoenix/pull/19230#pullrequestreview-6533951507) COMMENT review on phoenix #19230 (evals rate limiter): token wait now counts against the executor timeout; default floor changes for 0.1 to 0.8 RPS
+- 2026-12-28: [Arize-ai/phoenix#19231](https://github.com/Arize-ai/phoenix/pull/19231#pullrequestreview-6527324131) Review of phoenix-otel #19231: redundant lowercasing and a remaining gRPC drop of OTEL_EXPORTER_OTLP_HEADERS
+<!-- OSS-UPSTREAM:END -->
